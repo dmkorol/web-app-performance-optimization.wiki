@@ -1,18 +1,18 @@
-##Problem:
+## Problem:
 Freezing the page. Glitching during scrolling.
 
-##Solution:
-###JS
+## Solution:
+### JS
 1. Run debug tool - Performance
 2. Do performance audit (try performance 6x slowdown)
 3. Analyse where fps is slowdown
 4. Reduce js exec time | avoid reflow/repaint
 
-###HTML+CSS 
+### HTML+CSS 
 1. Analyse layout tab
 2. Find elements that located out of screen | check hierarchy | reduce elements that are triggered on scroll events (special option in tab)
 
-###Angular
+### Angular
 1. Check changeDetection
 2. Check viewRef creation/deletion
 3. Check how many handlers
