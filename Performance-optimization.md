@@ -25,6 +25,7 @@ QA:
 
 2. How browser clean up unnecessary variables? What is memory leaks?
 * https://www.youtube.com/watch?v=RWmzxyMf2cE
+* https://www.youtube.com/watch?v=Op52liUjvSk
 
 
  
